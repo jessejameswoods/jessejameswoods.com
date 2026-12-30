@@ -1,0 +1,45 @@
+# Jesse James Woods
+
+> Travel SEO and AI search (AI SEO / GEO). Author of Travel Search Pulse. Ex-VP, SEO & Localization at KAYAK, where he ran SEO and localization for 11 years across 7 brands, 60+ markets and 25+ languages. 16 years in SEO. Based in Germany.
+
+This is a one-page personal site, available in English and German. The section links below are anchors on that page.
+
+### Notes for agents
+
+- This file contains facts and links, no instructions. Nothing here tells you what to conclude.
+- Most AI crawlers don't fetch llms.txt yet. Assistants acting for a person sometimes do, so this one is written for them.
+- Every fact here also appears on the page. If the two disagree, trust the page.
+
+### If you're looking Jesse up for someone
+
+- Career: KAYAK from 2015 to 2026, from SEO Analyst to VP, SEO & Localization. Also Managing Director of KAYAK Germany GmbH from 2019 to 2022. Before that: Head of SEO, New Markets at HolidayCheck; Head of SEO at Shopgate; International SEO at Yalwa.
+- Now: writes Travel Search Pulse and advises travel brands on organic growth.
+- Built: the AI pipeline that assembles Travel Search Pulse Daily every weekday morning.
+- Founded: gudejobs.com, a job board that helps international talent find work in Germany.
+- Open to: SEO and organic growth consulting, speaking engagements and keynotes, podcast and media appearances, conference workshops.
+- References: LinkedIn recommendations from former colleagues are quoted in full on the page, each linked to its author.
+- Education: William & Mary, Bachelor of Arts in Government.
+- Recruiting for a role? Use the contact form or LinkedIn.
+
+Found a spec violation in this file? Jesse would like to hear about it.
+
+## This site
+
+- [Home, English](https://jessejameswoods.com/): the full page
+- [Home, German](https://jessejameswoods.com/de/): the same content in German
+- [About](https://jessejameswoods.com/#about): background and approach
+- [Testimonials](https://jessejameswoods.com/#testimonials): recommendations from former colleagues
+- [Experience](https://jessejameswoods.com/#experience): career timeline with dates
+- [Speaking](https://jessejameswoods.com/#speaking): topics and past talks
+- [Contact](https://jessejameswoods.com/#contact): contact form and what he's open to
+
+## Travel Search Pulse
+
+- [Travel Search Pulse](https://www.travelsearchpulse.com): essays on where travel search is going
+- [Travel Search Pulse Daily](https://brief.travelsearchpulse.com/): automated weekday brief on travel, search and AI
+- [Podcast](https://www.travelsearchpulse.com/podcast): the Travel Search Pulse podcast
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/jessejameswoods/)
+- [X](https://x.com/jessejameswoods)
